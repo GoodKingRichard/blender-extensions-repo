@@ -20,11 +20,7 @@ https://github.com/GoodKingRichard/blender-extensions-repo
 10. Browse the newly populated list and click Install on the extensions you want to use.
 
 ## Development
-To add a new extension to this repository:
-
-1. Create a new folder for your extension.
-2. Ensure it contains a manifest.json file in the root directory.
-3. Push the folder to this repository.
+To suggest a new extension for this repository, submit an issue with a link to the extension and a sentence or two about why it would be good to add
 
 ### License
 All extensions in this repository are licensed under the GNU General Public License (GPL).
