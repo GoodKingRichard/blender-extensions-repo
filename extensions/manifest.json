@@ -1,7 +1,7 @@
 {
-    "name": "Test Extension",
+    "name": "GoodKingRichard's Extensions",
     "version": "1.0.0",
-    "description": "A test extension to see if the repository works.",
+    "description": "My collection of Blender extensions.",
     "author": "GoodKingRichard",
     "blender_version": "4.2",
     "license": "GPL"
