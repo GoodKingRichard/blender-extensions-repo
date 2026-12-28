@@ -1,0 +1,8 @@
+{
+    "name": "GoodKingRichard Extensions",
+    "version": "1.0.0",
+    "description": "My custom Blender extensions repository.",
+    "author": "GoodKingRichard",
+    "blender_version": "4.2",
+    "license": "GPL"
+}
