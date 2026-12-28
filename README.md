@@ -19,8 +19,8 @@ https://github.com/GoodKingRichard/blender-extensions-repo
 9. Click Create
 10. Browse the newly populated list and click Install on the extensions you want to use.
 
-## Development
+## Suggestions
 To suggest a new extension for this repository, submit an issue with a link to the extension and a sentence or two about why it would be good to add
 
-### License
+## License
 All extensions in this repository are licensed under the GNU General Public License (GPL).
